@@ -1,0 +1,42 @@
+# ─────────────────────────────────────────────
+# YOLO Dataset Configuration
+# configs/dataset.yaml
+# Used by: ultralytics YOLO trainer
+# ─────────────────────────────────────────────
+
+# Dataset root (relative to project root OR absolute path)
+path: dataset/processed
+
+# Subdirectories for images
+train: train/images
+val: val/images
+test: test/images
+
+# Number of classes
+nc: 23
+
+# Class names (VinDr-CXR 14 findings + "No finding" + others)
+names:
+  0: Aortic enlargement
+  1: Atelectasis
+  2: Calcification
+  3: Cardiomegaly
+  4: Clavicle fracture
+  5: Consolidation
+  6: Edema
+  7: Emphysema
+  8: Enlarged PA
+  9: ILD
+  10: Infiltration
+  11: Lung Opacity
+  12: Lung cavity
+  13: Lung cyst
+  14: Mediastinal shift
+  15: Nodule/Mass
+  16: Pleural effusion
+  17: Pleural thickening
+  18: Pneumothorax
+  19: Pulmonary fibrosis
+  20: Rib fracture
+  21: Other lesion
+  22: No finding

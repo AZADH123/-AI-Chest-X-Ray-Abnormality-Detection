@@ -1,0 +1,59 @@
+{
+  "file_id": "2b076161-be14-44c7-9e7c-a967d3dd5733",
+  "filename": "ef4bce5459a290d149cc22f9919614_big_gallery.jpg",
+  "timestamp": "2026-05-23T04:07:30.319437+00:00",
+  "patient_note": "AI-assisted screening \u2014 not a clinical diagnosis",
+  "detections": [
+    {
+      "class_id": 15,
+      "class_name": "Nodule/Mass",
+      "confidence": 0.82,
+      "severity": "high",
+      "bbox": {
+        "x1": 346.5,
+        "y1": 147.2,
+        "x2": 428.4,
+        "y2": 223.8
+      }
+    },
+    {
+      "class_id": 17,
+      "class_name": "Pleural thickening",
+      "confidence": 0.61,
+      "severity": "medium",
+      "bbox": {
+        "x1": 50.4,
+        "y1": 176.7,
+        "x2": 138.6,
+        "y2": 412.3
+      }
+    },
+    {
+      "class_id": 5,
+      "class_name": "Consolidation",
+      "confidence": 0.44,
+      "severity": "low",
+      "bbox": {
+        "x1": 220.5,
+        "y1": 324.0,
+        "x2": 378.0,
+        "y2": 424.1
+      }
+    }
+  ],
+  "num_detections": 3,
+  "summary": "[DEMO MODE \u2014 not a real analysis] AI screening detected 3 finding(s) across 3 class(es):\n\n  \u2022 Nodule/Mass (1x, avg conf 82%): \u26a0 Potential lung mass \u2014 priority review\n  \u2022 Pleural thickening (1x, avg conf 61%): \u2139 Pleural thickening detected\n  \u2022 Consolidation (1x, avg conf 44%): \u2139 Consolidation detected \u2014 possible infection/pneumonia\n\n\u2695 DISCLAIMER: This is an AI-assisted screening tool intended for educational and research purposes only. It is NOT a substitute for professional radiological evaluation. Please consult a qualified radiologist.",
+  "metrics": {
+    "total_detections": 3,
+    "high_confidence": 1,
+    "medium_confidence": 1,
+    "low_confidence": 1,
+    "inference_time_ms": 12.5,
+    "demo_mode": true,
+    "classes_detected": [
+      "Consolidation",
+      "Pleural thickening",
+      "Nodule/Mass"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+# ─────────────────────────────────────────────
+# AI Chest X-Ray Abnormality Detection System
+# requirements.txt
+# ─────────────────────────────────────────────
+
+# Core AI / Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.200          # YOLOv8
+
+# Computer Vision
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Medical Imaging
+pydicom>=2.4.0
+pylibjpeg>=2.0.0              # JPEG transfer syntax support for pydicom
+
+# Explainable AI
+grad-cam>=1.4.8               # pytorch-grad-cam
+
+# Numerical & Data
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+# ML Utilities
+scikit-learn>=1.3.0
+albumentations>=1.3.1
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Backend API
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6       # file upload support
+aiofiles>=23.2.1
+
+# Config & Env
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+pydantic>=2.4.0
+pydantic-settings>=2.0.3
+
+# Frontend (Streamlit UI)
+streamlit>=1.28.0
+streamlit-image-comparison>=0.0.4  # before/after slider
+
+# Reporting
+reportlab>=4.0.0              # optional PDF report generation
+Jinja2>=3.1.2                 # HTML report templates
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+httpx>=0.25.0                 # async test client for FastAPI
+
+# Utilities
+tqdm>=4.66.0
+loguru>=0.7.0
+requests>=2.31.0

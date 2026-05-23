@@ -1,0 +1,77 @@
+2026-05-23 09:30:28.511 | INFO     | backend.main:lifespan:59 - ============================================================
+2026-05-23 09:30:28.511 | INFO     | backend.main:lifespan:60 -   AI Chest X-Ray Abnormality Detection System
+2026-05-23 09:30:28.511 | INFO     | backend.main:lifespan:61 -   Version: 1.0.0
+2026-05-23 09:30:28.511 | INFO     | backend.main:lifespan:62 - ============================================================
+2026-05-23 09:30:28.511 | INFO     | backend.main:lifespan:65 - Loading detection model...
+2026-05-23 09:30:28.512 | INFO     | backend.core.dependencies:get_detector:33 - Initializing ChestXRayDetector...
+2026-05-23 09:30:28.512 | WARNING  | backend.services.detector:_load_model:84 - Model weights not found at: C:\Users\hp\OneDrive\Desktop\YOLO\weights\best.pt
+  → Running in DEMO MODE with mock detections.
+  → Train the model with: python backend/training/train.py
+2026-05-23 09:30:28.513 | WARNING  | backend.main:lifespan:68 - ⚠  Running in DEMO MODE — no trained weights found.
+2026-05-23 09:30:28.514 | WARNING  | backend.main:lifespan:69 -    To train: python backend/training/train.py
+2026-05-23 09:30:28.517 | INFO     | backend.main:lifespan:80 - 🚀 API ready at http://127.0.0.1:8000
+2026-05-23 09:30:28.517 | INFO     | backend.main:lifespan:81 - 📚 Swagger UI: http://127.0.0.1:8000/docs
+2026-05-23 09:35:00.468 | INFO     | backend.api.routes.upload:upload_image:66 - Uploaded: WhatsApp Image 2023-07-20 at 10.48.32 AM.jpeg → outputs\uploads\4f01c3eb-9c73-4e9f-8771-d5a6eef47e7e.jpeg (38.7 KB)
+2026-05-23 09:35:01.177 | INFO     | backend.api.routes.predict:predict:62 - Running detection on file_id=4f01c3eb-9c73-4e9f-8771-d5a6eef47e7e
+2026-05-23 09:35:01.178 | INFO     | backend.services.detector:_demo_predict:190 - DEMO MODE: generating mock detections
+2026-05-23 09:35:40.512 | INFO     | backend.api.routes.heatmap:heatmap:55 - Generating EigenCAM heatmap for file_id=4f01c3eb-9c73-4e9f-8771-d5a6eef47e7e
+2026-05-23 09:35:50.739 | INFO     | backend.services.report_service:generate_pdf:238 - PDF report saved: C:\Users\hp\OneDrive\Desktop\YOLO\outputs\reports\4f01c3eb-9c73-4e9f-8771-d5a6eef47e7e_report.pdf
+2026-05-23 09:37:30.063 | INFO     | backend.api.routes.upload:upload_image:66 - Uploaded: ef4bce5459a290d149cc22f9919614_big_gallery.jpg → outputs\uploads\2b076161-be14-44c7-9e7c-a967d3dd5733.jpg (41.0 KB)
+2026-05-23 09:37:30.206 | INFO     | backend.api.routes.predict:predict:62 - Running detection on file_id=2b076161-be14-44c7-9e7c-a967d3dd5733
+2026-05-23 09:37:30.207 | INFO     | backend.services.detector:_demo_predict:190 - DEMO MODE: generating mock detections
+2026-05-23 09:38:47.345 | INFO     | backend.api.routes.heatmap:heatmap:55 - Generating EigenCAM heatmap for file_id=2b076161-be14-44c7-9e7c-a967d3dd5733
+2026-05-23 09:39:02.793 | INFO     | backend.services.report_service:generate_pdf:238 - PDF report saved: C:\Users\hp\OneDrive\Desktop\YOLO\outputs\reports\2b076161-be14-44c7-9e7c-a967d3dd5733_report.pdf
+2026-05-23 09:44:41.568 | INFO     | backend.api.routes.upload:upload_image:66 - Uploaded: ef4bce5459a290d149cc22f9919614_big_gallery.jpg → outputs\uploads\97b34551-bb47-40d4-98af-55f9769a9325.jpg (41.0 KB)
+2026-05-23 09:44:41.706 | INFO     | backend.api.routes.predict:predict:62 - Running detection on file_id=97b34551-bb47-40d4-98af-55f9769a9325
+2026-05-23 09:44:41.707 | INFO     | backend.services.detector:_demo_predict:190 - DEMO MODE: generating mock detections
+2026-05-23 09:49:16.957 | INFO     | backend.main:lifespan:85 - Shutting down AI Chest X-Ray System...
+2026-05-23 10:39:39.152 | INFO     | backend.main:lifespan:59 - ============================================================
+2026-05-23 10:39:39.155 | INFO     | backend.main:lifespan:60 -   AI Chest X-Ray Abnormality Detection System
+2026-05-23 10:39:39.155 | INFO     | backend.main:lifespan:61 -   Version: 1.0.0
+2026-05-23 10:39:39.156 | INFO     | backend.main:lifespan:62 - ============================================================
+2026-05-23 10:39:39.156 | INFO     | backend.main:lifespan:65 - Loading detection model...
+2026-05-23 10:39:39.156 | INFO     | backend.core.dependencies:get_detector:33 - Initializing ChestXRayDetector...
+2026-05-23 10:39:39.156 | WARNING  | backend.services.detector:_load_model:84 - Model weights not found at: C:\Users\hp\OneDrive\Desktop\YOLO\weights\best.pt
+  → Running in DEMO MODE with mock detections.
+  → Train the model with: python backend/training/train.py
+2026-05-23 10:39:39.156 | WARNING  | backend.main:lifespan:68 - ⚠  Running in DEMO MODE — no trained weights found.
+2026-05-23 10:39:39.157 | WARNING  | backend.main:lifespan:69 -    To train: python backend/training/train.py
+2026-05-23 10:39:39.160 | INFO     | backend.main:lifespan:80 - 🚀 API ready at http://127.0.0.1:8000
+2026-05-23 10:39:39.160 | INFO     | backend.main:lifespan:81 - 📚 Swagger UI: http://127.0.0.1:8000/docs
+2026-05-23 10:46:29.387 | INFO     | backend.api.routes.upload:upload_image:66 - Uploaded: ef4bce5459a290d149cc22f9919614_big_gallery.jpg → outputs\uploads\a6ca1797-09e3-423b-8b70-9115577a350d.jpg (41.0 KB)
+2026-05-23 10:46:29.620 | INFO     | backend.api.routes.predict:predict:62 - Running detection on file_id=a6ca1797-09e3-423b-8b70-9115577a350d
+2026-05-23 10:46:29.620 | INFO     | backend.services.detector:_demo_predict:190 - DEMO MODE: generating mock detections
+2026-05-23 10:46:34.218 | INFO     | backend.api.routes.upload:upload_image:66 - Uploaded: ef4bce5459a290d149cc22f9919614_big_gallery.jpg → outputs\uploads\45b6f4bf-c8e3-4b3f-ba46-3d5223cd439e.jpg (41.0 KB)
+2026-05-23 10:46:34.290 | INFO     | backend.api.routes.predict:predict:62 - Running detection on file_id=45b6f4bf-c8e3-4b3f-ba46-3d5223cd439e
+2026-05-23 10:46:34.291 | INFO     | backend.services.detector:_demo_predict:190 - DEMO MODE: generating mock detections
+2026-05-23 10:46:41.754 | INFO     | backend.api.routes.heatmap:heatmap:55 - Generating EigenCAM heatmap for file_id=45b6f4bf-c8e3-4b3f-ba46-3d5223cd439e
+2026-05-23 10:46:49.418 | INFO     | backend.services.report_service:generate_pdf:238 - PDF report saved: C:\Users\hp\OneDrive\Desktop\YOLO\outputs\reports\45b6f4bf-c8e3-4b3f-ba46-3d5223cd439e_report.pdf
+2026-05-23 11:01:30.290 | INFO     | backend.main:lifespan:59 - ============================================================
+2026-05-23 11:01:30.290 | INFO     | backend.main:lifespan:60 -   AI Chest X-Ray Abnormality Detection System
+2026-05-23 11:01:30.290 | INFO     | backend.main:lifespan:61 -   Version: 1.0.0
+2026-05-23 11:01:30.290 | INFO     | backend.main:lifespan:62 - ============================================================
+2026-05-23 11:01:30.290 | INFO     | backend.main:lifespan:65 - Loading detection model...
+2026-05-23 11:01:30.293 | INFO     | backend.core.dependencies:get_detector:33 - Initializing ChestXRayDetector...
+2026-05-23 11:01:30.293 | WARNING  | backend.services.detector:_load_model:84 - Model weights not found at: C:\Users\hp\OneDrive\Desktop\YOLO\weights\best.pt
+  → Running in DEMO MODE with mock detections.
+  → Train the model with: python backend/training/train.py
+2026-05-23 11:01:30.293 | WARNING  | backend.main:lifespan:68 - ⚠  Running in DEMO MODE — no trained weights found.
+2026-05-23 11:01:30.293 | WARNING  | backend.main:lifespan:69 -    To train: python backend/training/train.py
+2026-05-23 11:01:30.293 | INFO     | backend.main:lifespan:80 - 🚀 API ready at http://127.0.0.1:8000
+2026-05-23 11:01:30.296 | INFO     | backend.main:lifespan:81 - 📚 Swagger UI: http://127.0.0.1:8000/docs
+2026-05-23 11:01:58.798 | INFO     | backend.api.routes.upload:upload_image:66 - Uploaded: ef4bce5459a290d149cc22f9919614_big_gallery.jpg → outputs\uploads\d8439893-30c7-427c-9c37-92270c6a6ca6.jpg (41.0 KB)
+2026-05-23 11:01:58.918 | INFO     | backend.api.routes.predict:predict:62 - Running detection on file_id=d8439893-30c7-427c-9c37-92270c6a6ca6
+2026-05-23 11:01:58.932 | INFO     | backend.services.detector:_demo_predict:190 - DEMO MODE: generating mock detections
+2026-05-23 11:05:08.865 | INFO     | backend.main:lifespan:59 - ============================================================
+2026-05-23 11:05:08.865 | INFO     | backend.main:lifespan:60 -   AI Chest X-Ray Abnormality Detection System
+2026-05-23 11:05:08.865 | INFO     | backend.main:lifespan:61 -   Version: 1.0.0
+2026-05-23 11:05:08.865 | INFO     | backend.main:lifespan:62 - ============================================================
+2026-05-23 11:05:08.868 | INFO     | backend.main:lifespan:65 - Loading detection model...
+2026-05-23 11:05:08.868 | INFO     | backend.core.dependencies:get_detector:33 - Initializing ChestXRayDetector...
+2026-05-23 11:05:08.869 | WARNING  | backend.services.detector:_load_model:84 - Model weights not found at: C:\Users\hp\OneDrive\Desktop\YOLO\weights\best.pt
+  → Running in DEMO MODE with mock detections.
+  → Train the model with: python backend/training/train.py
+2026-05-23 11:05:08.869 | WARNING  | backend.main:lifespan:68 - ⚠  Running in DEMO MODE — no trained weights found.
+2026-05-23 11:05:08.869 | WARNING  | backend.main:lifespan:69 -    To train: python backend/training/train.py
+2026-05-23 11:05:08.871 | INFO     | backend.main:lifespan:80 - 🚀 API ready at http://127.0.0.1:8000
+2026-05-23 11:05:08.871 | INFO     | backend.main:lifespan:81 - 📚 Swagger UI: http://127.0.0.1:8000/docs

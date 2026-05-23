@@ -1,0 +1,111 @@
+# ─────────────────────────────────────────────
+# AI Chest X-Ray Abnormality Detection System
+# configs/config.yaml — Central Configuration
+# ─────────────────────────────────────────────
+
+# ── Model Settings ──────────────────────────
+model:
+  weights: weights/best.pt          # Path to trained weights (relative to project root)
+  pretrained: yolov8n.pt            # Base model for training (downloads automatically)
+  img_size: 640                     # Input image size (pixels)
+  conf_threshold: 0.25              # Minimum confidence for a detection to be reported
+  iou_threshold: 0.45               # NMS IoU threshold
+  max_detections: 50                # Max detections per image
+  device: auto                      # 'auto', 'cpu', or '0'/'0,1' for GPU index(es)
+
+# ── Dataset Settings ────────────────────────
+dataset:
+  root: dataset/processed           # Root of the YOLO-formatted dataset
+  raw_images: dataset/images        # Raw PNG/DICOM images
+  raw_labels: dataset/labels        # Raw YOLO label .txt files
+  train_split: 0.70
+  val_split: 0.20
+  test_split: 0.10
+  random_seed: 42
+
+  # VinDr-CXR source (before preprocessing)
+  vindrcxr_root: dataset/raw/vindrcxr   # Drop the unzipped VinDr-CXR here
+  vindrcxr_train_csv: dataset/raw/vindrcxr/annotations/train_annotations.csv
+  vindrcxr_train_image_labels: dataset/raw/vindrcxr/annotations/image_labels_train.csv
+
+  # Class definitions (14 VinDr-CXR findings mapped to detection classes)
+  # Index 0 is reserved for "No Finding" (background / negative)
+  classes:
+    0: Aortic enlargement
+    1: Atelectasis
+    2: Calcification
+    3: Cardiomegaly
+    4: Clavicle fracture
+    5: Consolidation
+    6: Edema
+    7: Emphysema
+    8: Enlarged PA
+    9: ILD
+    10: Infiltration
+    11: Lung Opacity
+    12: Lung cavity
+    13: Lung cyst
+    14: Mediastinal shift
+    15: Nodule/Mass
+    16: Pleural effusion
+    17: Pleural thickening
+    18: Pneumothorax
+    19: Pulmonary fibrosis
+    20: Rib fracture
+    21: Other lesion
+    22: No finding
+
+# ── Training Hyperparameters ─────────────────
+training:
+  epochs: 100
+  batch_size: 16          # Reduce to 8 if OOM on CPU
+  learning_rate: 0.01
+  momentum: 0.937
+  weight_decay: 0.0005
+  warmup_epochs: 3
+  patience: 15            # Early stopping patience
+  save_period: 10         # Save checkpoint every N epochs
+  output_dir: outputs/training
+  project_name: chest_xray_detection
+  workers: 4              # DataLoader workers (set to 0 on Windows if issues)
+
+  # Augmentation (conservative for medical images)
+  augment:
+    hsv_h: 0.0          # No hue shift (grayscale X-rays)
+    hsv_s: 0.0          # No saturation
+    hsv_v: 0.2          # Slight brightness variation
+    degrees: 5.0         # Max rotation ±5°
+    translate: 0.05
+    scale: 0.1
+    flipud: 0.0          # No vertical flip (anatomical orientation matters)
+    fliplr: 0.0          # No horizontal flip for chest X-rays
+    mosaic: 0.5
+    mixup: 0.0
+
+# ── Inference Settings ───────────────────────
+inference:
+  output_dir: outputs/predictions
+  heatmap_dir: outputs/heatmaps
+  report_dir: outputs/reports
+  save_annotated: true
+  heatmap_alpha: 0.5     # Overlay transparency (0=transparent, 1=opaque)
+  gradcam_method: EigenCAM   # Options: GradCAM, EigenCAM, GradCAMPlusPlus, LayerCAM
+
+# ── API Settings ─────────────────────────────
+api:
+  host: 127.0.0.1
+  port: 8000
+  reload: true
+  max_upload_size_mb: 50
+  allowed_extensions:
+    - .png
+    - .jpg
+    - .jpeg
+    - .dcm
+    - .dicom
+
+# ── Logging ──────────────────────────────────
+logging:
+  level: INFO             # DEBUG | INFO | WARNING | ERROR
+  log_dir: outputs/logs
+  log_file: xray_system.log
